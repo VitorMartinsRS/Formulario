@@ -33,7 +33,6 @@ Um sistema desktop completo para gerenciamento de finanças pessoais, desenvolvi
 ## 🚀 Como Executar
 
 ### Pré-requisitos
-```bash
 Python 3.7 ou superior
 pip (gerenciador de pacotes Python)
 Instalação das Dependências
@@ -166,9 +165,7 @@ Abrir um Pull Request
 Este projeto está sob a licença MIT. Veja o arquivo LICENSE para mais detalhes.
 
 📞 Contato
-Seu Nome - @seutwitter - seuemail@exemplo.com
-
-Link do Projeto: https://github.com/seuusuario/controle-financeiro
+Vitor Martins - (81)99271-0955 - vitorrsilveriomartins@gmail.com
 
 🙏 Agradecimentos
 Python e sua comunidade incrível
@@ -180,20 +177,10 @@ Matplotlib pela biblioteca de visualização
 Todos os usuários que forneceram feedback
 
 ⭐️ Se este projeto ajudou você, deixe uma estrela no GitHub! ⭐️
+<img width="627" height="602" alt="image" src="https://github.com/user-attachments/assets/bf2a26c9-3c72-4bd1-a54b-5bdba4e89d79" />
+<img width="508" height="547" alt="image" src="https://github.com/user-attachments/assets/2060501c-6fc1-4234-9525-d8e76ee393d9" />
+<img width="509" height="549" alt="image" src="https://github.com/user-attachments/assets/3d43cabf-bf74-41be-9d39-888f4601d77d" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7ee27028-4fc4-4d36-8d85-2790cdd381d7" />
 
-text
 
-Este README inclui:
 
-1. **Título e badges** - Mostra versões e licenças
-2. **Funcionalidades** - Lista completa do que o sistema faz
-3. **Como executar** - Instruções claras de instalação
-4. **Como usar** - Guia passo a passo
-5. **Estrutura do projeto** - Organização dos arquivos
-6. **Tecnologias** - Stack utilizada
-7. **Detalhamento** - Explicação mais profunda das features
-8. **Roadmap** - Futuras melhorias
-9. **Contribuição** - Como ajudar no projeto
-10. **Licença e contato** - Informações legais e sociais
-
-Você pode personalizar substituindo as informações de contato, adicionar screenshots do sistema e incluir um arquivo `LICENSE` se desejar tornar o repositório público com licença MIT.
